@@ -1,20 +1,20 @@
 {
-  "name": "pegasource",
-  "package": "pegasource",
-  "version": "1.0.0",
-  "title": "مكتبة pegasource للغة APL",
-  "description": "مكتبة pegasource للغة APL. كلمات عربية للغة APL تلف حزمة pegasource.",
-  "entry": "pegasource_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pegasource"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pegasource"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pegasource"
+ "name": "pegasource",
+ "package": "pegasource",
+ "version": "1.0.0",
+ "title": "مكتبة pegasource للغة APL",
+ "description": "تحليل حزم الشبكة والبيانات الجغرافية بأسماء عربية: الإحصاءات والعناقيد وتقدير المسار.",
+ "entry": "pegasource_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pegasource"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pegasource"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pegasource"
 }
